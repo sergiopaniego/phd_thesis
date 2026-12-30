@@ -21,7 +21,7 @@ title_separator          : "-"
 subtitle                 : PhD thesis
 name                     : "Sergio Paniego Blanco"
 description              : "PhD thesis"
-url                      : http://sergiopaniego.github.io/phd_thesis
+url                      : https://sergiopaniego.com/phd_thesis
 baseurl                  : # the subpath of your site, e.g. "/blog"
 repository               : phd_thesis
 teaser                   : # path of fallback teaser image, e.g. "/assets/images/500x300.png"
