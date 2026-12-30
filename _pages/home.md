@@ -11,7 +11,7 @@ classes: wide
 <p style="text-align: center; font-weight: bold; font-size: 24px; margin: 10px 0;">2024</p>
 
 <p style="text-align: center; margin: 10px 0; font-size: 18px;">
-    Author: <a href="https://sergiopaniego.github.io/" style="color: #007BFF; text-decoration: none;">Sergio Paniego</a>
+    Author: <a href="https://sergiopaniego.com/" style="color: #007BFF; text-decoration: none;">Sergio Paniego</a>
 </p>
 
 <div class="container" style="overflow: hidden; display: flex; justify-content: center; align-items: center; margin: 20px 0;">
@@ -137,7 +137,7 @@ classes: wide
     school       = {Universidad Rey Juan Carlos},
     year         = {2024},
     address      = {Madrid, Spain},
-    url          = {https://sergiopaniego.github.io/phd_thesis/}
+    url          = {https://sergiopaniego.com/phd_thesis/}
 }
 ``` 
 
